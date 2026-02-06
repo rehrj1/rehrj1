@@ -1,7 +1,7 @@
 <h1 align="left">Hi 👋, I'm Rehan Tariq</h1>
 <h3 align="left">A passionate Computer Science student from FAST NUCES Lahore, Pakistan</h3>
 
-🎓 **BS(CS) Student** at [FAST NUCES](http://lhr.nu.edu.pk/) — Semester 6<br/>
+🎓 **BS(EE) Student** at [FAST NUCES](http://lhr.nu.edu.pk/) — Semester 6<br/>
 💻 **Programming Focus:** Data Structures & Algorithms<br/>
 📚 **Repository:** [Leet-Code](https://github.com/rehrj1/Leet-Code.git) — 13+ Algorithms Implementation<br/>
 🌱 **Learning:** Advanced Algorithms, System Design & Optimization<br/>
